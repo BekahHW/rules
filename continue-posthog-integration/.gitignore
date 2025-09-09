@@ -1,0 +1,12 @@
+# Environment variables - contains API keys
+.env
+
+# Generated data files
+*.json
+daily-report-*.md
+continuous-ai.log
+baseline-data.json
+adaptive-monitoring.json
+
+# Temporary files
+*.tmp
