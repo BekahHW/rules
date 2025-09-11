@@ -8,5 +8,10 @@ continuous-ai.log
 baseline-data.json
 adaptive-monitoring.json
 
+# Tracking files
+.created_issues.json
+
 # Temporary files
 *.tmp
+
+config.yaml
